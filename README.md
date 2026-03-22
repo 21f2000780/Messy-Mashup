@@ -15,3 +15,8 @@ Classify audio mashups into one of **10 music genres**: blues, classical, countr
 
 
 This train-test distribution mismatch is the core difficulty — models that score 0.70 on validation can score 0.10 on Kaggle.
+
+Best Result achieved by
+
+
+AST Fine-tuned model - val f1 was around 0.82+ and kaggle f1 score  0.938
